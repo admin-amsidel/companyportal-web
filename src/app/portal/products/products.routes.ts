@@ -76,6 +76,13 @@ export const PRODUCT_ROUTES: Routes = [
     loadComponent: () => import('./sales-editor').then((m) => m.SalesEditor),
   },
   {
+    path: 'window-quotes',
+    title: 'Door & window quotes' + T,
+    canActivate: [menuGuard],
+    data: { menu: 'PROD_WINDOW_QUOTES' },
+    loadComponent: () => import('./window-quotes/window-quotes').then((m) => m.WindowQuotes),
+  },
+  {
     path: 'sales-orders',
     title: 'Sales orders' + T,
     canActivate: [menuGuard],
